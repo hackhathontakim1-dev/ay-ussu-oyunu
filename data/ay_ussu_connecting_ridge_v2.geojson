@@ -1,0 +1,3458 @@
+{
+  "type": "FeatureCollection",
+  "name": "Milli Ay Ussu - Connecting Ridge Yerlesim Plani v2",
+  "metadata": {
+    "koordinat": "GeoJSON [boylam, enlem], derece; boylam -180..180 doğu pozitif (209.95°D = -150.05°)",
+    "cisim": "Ay (IAU yarıçapı 1737.4 km) – Dünya haritasında açmayın, ölçek yanlış görünür",
+    "bolge": "NASA Artemis III aday bölgesi 'Connecting Ridge' (Shackleton–de Gerlache sırtı, 2022 listesi)",
+    "merkez": [
+      -150.05233,
+      -89.53432
+    ],
+    "merkez_kaynak": "Gracy & Lee, 55. LPSC (2024), abstract 1695 – Connecting Ridge aday iniş noktası (2 km yarıçaplı keşif alanı)",
+    "yerel_cizim": "Yerleşim kutup merkezli eşit uzaklık düzleminde metre cinsinden kurulup enlem/boylama çevrildi",
+    "uyari": "Kaynak koordinatları dışındaki tüm noktalar tasarım varsayımıdır; eğim ve gölge LOLA/LROC verisiyle doğrulanmalıdır."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "21",
+        "ad": "21 - Merkezi Yaşam ve Toplanma Alanı",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Basınçlı koridorların birleştiği merkez modül. Keşif alanının merkezine oturur.",
+        "kaynak": "Gracy & Lee, 55. LPSC (2024), abstract 1695 – Connecting Ridge aday iniş noktası (2 km yarıçaplı keşif alanı)",
+        "merkeze_uzaklik_m": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.05233,
+          -89.53432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05",
+        "ad": "05 - Yaşam Destek Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Su altyapısı tarafında; boru hatları kısa kalır.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.299041,
+          -89.535468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "06",
+        "ad": "06 - Uyku ve Konaklama Alanı",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Lojistik ve iniş tarafının tersinde; sessiz ve toz almaz.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.297562,
+          -89.53316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "07",
+        "ad": "07 - Mutfak ve Gıda Deposu",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Uyku ve hijyen modüllerinin arasında.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.052072,
+          -89.532012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "08",
+        "ad": "08 - Hijyen ve Egzersiz Alanı",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Enerji tarafında; su geri kazanıma koridorla bağlı.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.806837,
+          -89.533163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "10",
+        "ad": "10 - Sağlık ve Revir Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Hava kilidine yakın: yaralı astronot en kısa yoldan girer.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.052591,
+          -89.536628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "12",
+        "ad": "12 - Hava Kilidi",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "İniş ve lojistik yönüne bakar; EVA (yürüyüş) ve araç trafiği burada buluşur.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.815218,
+          -89.535874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "09",
+        "ad": "09 - Sera",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Çekirdeğin kenarında; su ünitelerine yakın.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 130
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.579785,
+          -89.534296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "23",
+        "ad": "23 - Radyasyondan Korunma Sığınağı",
+        "kategori": "yapi",
+        "alt_kategori": "yasam",
+        "aciklama": "Merkez modüle en yakın yapı: güneş fırtınası uyarısında herkes 1 dakikada ulaşır. Regolitle örtülü.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.143228,
+          -89.533034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "18",
+        "ad": "18 - Sıvı Depolama Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "altyapi",
+        "aciklama": "Su ve yakıt tankları; çekirdeğe yakın ama basınçlı hacmin dışında.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 260
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.740847,
+          -89.54085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "19",
+        "ad": "19 - Su Geri Kazanım Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "altyapi",
+        "aciklama": "Atık suyu geri kazanır; yaşam destek ünitesine yakın.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.792491,
+          -89.537063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "20",
+        "ad": "20 - Su Arıtma ve İşleme Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "altyapi",
+        "aciklama": "Buz çıkarma sahası ile üs arasında; ham buzu işler.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.361242,
+          -89.548149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "25",
+        "ad": "25 - Buz Çıkarma Sahası (ISRU) – YENİ",
+        "kategori": "yapi",
+        "alt_kategori": "altyapi",
+        "aciklama": "Kalıcı gölgeli bölge (PSR) kenarında buz çıkarma. Koordinat yayımlanmış çalışmadan.",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları",
+        "merkeze_uzaklik_m": 2189
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.73139,
+          -89.57512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "02",
+        "ad": "02 - Batarya Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "enerji",
+        "aciklama": "Gece ve gölge dönemleri için depolama; çekirdeğe yakın.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 260
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.016649,
+          -89.532762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "03",
+        "ad": "03 - Güç Aktarım Ünitesi",
+        "kategori": "yapi",
+        "alt_kategori": "enerji",
+        "aciklama": "Güneş sahası ve reaktör hatlarının birleştiği dağıtım noktası.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 400
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.563065,
+          -89.529231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "04",
+        "ad": "04 - Sinyal Menzil Genişletici",
+        "kategori": "yapi",
+        "alt_kategori": "iletisim",
+        "aciklama": "Sırtın yüksek tarafında, güneş sahası yolunda; Dünya ve rover bağlantısı için görüş alanı geniş.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 1200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.683726,
+          -89.518129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "26",
+        "ad": "26 - Güneş Enerjisi Sahası (dikey paneller) – YENİ",
+        "kategori": "yapi",
+        "alt_kategori": "enerji",
+        "aciklama": "Kutupta güneş ufka yakın döner; paneller dikey kurulur. Koordinat, çalışmadaki yüksek aydınlanmalı güç noktası.",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları",
+        "merkeze_uzaklik_m": 3752
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.45633,
+          -89.47482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "01",
+        "ad": "01 - Nükleer Reaktör",
+        "kategori": "yapi",
+        "alt_kategori": "enerji",
+        "aciklama": "Çekirdekten 1,3 km uzakta, iniş ve ISRU yönlerinin tersinde. Çevresi kısıtlı bölge.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 1300
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.212692,
+          -89.500694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "22",
+        "ad": "22 - Soğutma Ünitesi (reaktör radyatörü)",
+        "kategori": "yapi",
+        "alt_kategori": "enerji",
+        "aciklama": "Reaktörün ısı atım radyatörleri; reaktöre yakın.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 1170
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.498063,
+          -89.508603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "13",
+        "ad": "13 - İniş Alanı",
+        "kategori": "yapi",
+        "alt_kategori": "lojistik",
+        "aciklama": "Çekirdeğe 1,4 km uzakta. Koordinat yayımlanmış çalışmadaki iniş noktası.",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları",
+        "merkeze_uzaklik_m": 1420
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.29613,
+          -89.5624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "17",
+        "ad": "17 - Kargo Deposu",
+        "kategori": "yapi",
+        "alt_kategori": "lojistik",
+        "aciklama": "İniş pedine giden yolun üstünde, roket egzozu tampon bölgesinin dışında.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 640
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.870762,
+          -89.546113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "15",
+        "ad": "15 - Araç Park Alanı",
+        "kategori": "yapi",
+        "alt_kategori": "lojistik",
+        "aciklama": "Garaj ve kargo arasında açık park alanı.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 450
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.900737,
+          -89.545931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "14",
+        "ad": "14 - Ay Aracı Garajı",
+        "kategori": "yapi",
+        "alt_kategori": "lojistik",
+        "aciklama": "Basınçlı rover bakım alanı; hava kilidine yaya yolu ile bağlı.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 400
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.564506,
+          -89.539751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "24",
+        "ad": "24 - Bilimsel Araştırma İstasyonu",
+        "kategori": "yapi",
+        "alt_kategori": "bilim",
+        "aciklama": "Kalıcı gölge ve buz tarafında; titreşim ve tozdan uzak, çekirdekten 600 m.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.485267,
+          -89.533882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "27",
+        "ad": "27 - Araç–Yaya Aktarma Noktası – YENİ",
+        "kategori": "yapi",
+        "alt_kategori": "lojistik",
+        "aciklama": "Araçların durduğu, yayaların indiği nokta. Araç yolu buradan sonra çekirdeğe girmez.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı",
+        "merkeze_uzaklik_m": 160
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.544569,
+          -89.537626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "11",
+        "ad": "11 - Basınçlı Koridor",
+        "kategori": "basincli_koridor",
+        "aciklama": "Merkezden her modüle yıldız (hub-and-spoke) bağlantı; yaşam çekirdeğinde dışarı çıkmadan dolaşılır.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.299041,
+              -89.535468
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.297562,
+              -89.53316
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.052072,
+              -89.532012
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -149.806837,
+              -89.533163
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.052591,
+              -89.536628
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -149.815218,
+              -89.535874
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.579785,
+              -89.534296
+            ]
+          ],
+          [
+            [
+              -150.05233,
+              -89.53432
+            ],
+            [
+              -150.143228,
+              -89.533034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16a",
+        "ad": "16a - Ana Lojistik Yolu",
+        "kategori": "arac_yolu",
+        "aciklama": "İniş → kargo → garaj/park → aktarma noktası.",
+        "genislik_m": 8,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -145.29613,
+            -89.5624
+          ],
+          [
+            -147.870762,
+            -89.546113
+          ],
+          [
+            -148.690384,
+            -89.543316
+          ],
+          [
+            -149.544569,
+            -89.537626
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16b",
+        "ad": "16b - Enerji Yolu",
+        "kategori": "arac_yolu",
+        "aciklama": "Aktarma noktası → güç aktarım → sinyal → güneş sahası.",
+        "genislik_m": 8,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.544569,
+            -89.537626
+          ],
+          [
+            -148.835242,
+            -89.534224
+          ],
+          [
+            -148.563065,
+            -89.529231
+          ],
+          [
+            -145.683726,
+            -89.518129
+          ],
+          [
+            -137.45633,
+            -89.47482
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16c",
+        "ad": "16c - Su / ISRU Yolu",
+        "kategori": "arac_yolu",
+        "aciklama": "Çekirdeğin dışından dolaşarak arıtma ünitesi ve buz sahasına gider.",
+        "genislik_m": 8,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.544569,
+            -89.537626
+          ],
+          [
+            -150.053196,
+            -89.541905
+          ],
+          [
+            -150.902519,
+            -89.542347
+          ],
+          [
+            -152.361242,
+            -89.548149
+          ],
+          [
+            -157.73139,
+            -89.57512
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16d",
+        "ad": "16d - Reaktör Servis Yolu",
+        "kategori": "arac_yolu",
+        "aciklama": "Çekirdeğin çevresinden dolaşan uzaktan bakım yolu. İnsanlı geçiş kısıtlı.",
+        "genislik_m": 8,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -148.835242,
+            -89.534224
+          ],
+          [
+            -149.395108,
+            -89.524869
+          ],
+          [
+            -150.338338,
+            -89.520672
+          ],
+          [
+            -151.828644,
+            -89.512461
+          ],
+          [
+            -153.498063,
+            -89.508603
+          ],
+          [
+            -153.212692,
+            -89.500694
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16e",
+        "ad": "16e - Bilim Yolu",
+        "kategori": "arac_yolu",
+        "aciklama": "Bilim istasyonuna giden rover yolu.",
+        "genislik_m": 8,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -150.902519,
+            -89.542347
+          ],
+          [
+            -151.830468,
+            -89.537925
+          ],
+          [
+            -152.485267,
+            -89.533882
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Y1",
+        "ad": "Y1 - Dış EVA Yürüyüş Halkası",
+        "kategori": "yaya_yolu",
+        "aciklama": "Çekirdeği 150 m yarıçapla çevreleyen yürüyüş halkası; araç girmez.",
+        "genislik_m": 3,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.74568,
+            -89.5386
+          ],
+          [
+            -149.842597,
+            -89.538967
+          ],
+          [
+            -149.946079,
+            -89.539192
+          ],
+          [
+            -150.052892,
+            -89.539267
+          ],
+          [
+            -150.159687,
+            -89.53919
+          ],
+          [
+            -150.263116,
+            -89.538964
+          ],
+          [
+            -150.359949,
+            -89.538595
+          ],
+          [
+            -150.447176,
+            -89.538096
+          ],
+          [
+            -150.522114,
+            -89.537481
+          ],
+          [
+            -150.582488,
+            -89.53677
+          ],
+          [
+            -150.626501,
+            -89.535984
+          ],
+          [
+            -150.652884,
+            -89.535149
+          ],
+          [
+            -150.660925,
+            -89.534289
+          ],
+          [
+            -150.65048,
+            -89.533431
+          ],
+          [
+            -150.621966,
+            -89.532601
+          ],
+          [
+            -150.576334,
+            -89.531823
+          ],
+          [
+            -150.515033,
+            -89.531122
+          ],
+          [
+            -150.439957,
+            -89.530517
+          ],
+          [
+            -150.353387,
+            -89.530027
+          ],
+          [
+            -150.257916,
+            -89.529667
+          ],
+          [
+            -150.15638,
+            -89.529447
+          ],
+          [
+            -150.05178,
+            -89.529373
+          ],
+          [
+            -149.947196,
+            -89.529448
+          ],
+          [
+            -149.845709,
+            -89.52967
+          ],
+          [
+            -149.750316,
+            -89.530032
+          ],
+          [
+            -149.663853,
+            -89.530523
+          ],
+          [
+            -149.588911,
+            -89.531128
+          ],
+          [
+            -149.527765,
+            -89.531831
+          ],
+          [
+            -149.482305,
+            -89.532609
+          ],
+          [
+            -149.453976,
+            -89.53344
+          ],
+          [
+            -149.443723,
+            -89.534298
+          ],
+          [
+            -149.451958,
+            -89.535158
+          ],
+          [
+            -149.47853,
+            -89.535993
+          ],
+          [
+            -149.522722,
+            -89.536777
+          ],
+          [
+            -149.583259,
+            -89.537488
+          ],
+          [
+            -149.658338,
+            -89.538101
+          ],
+          [
+            -149.74568,
+            -89.5386
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Y2",
+        "ad": "Y2 - Hava Kilidi – Aktarma Noktası",
+        "kategori": "yaya_yolu",
+        "genislik_m": 3,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.815218,
+            -89.535874
+          ],
+          [
+            -149.544569,
+            -89.537626
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Y3",
+        "ad": "Y3 - Hava Kilidi – Garaj",
+        "kategori": "yaya_yolu",
+        "genislik_m": 3,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.815218,
+            -89.535874
+          ],
+          [
+            -149.359358,
+            -89.537786
+          ],
+          [
+            -148.564506,
+            -89.539751
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Y4",
+        "ad": "Y4 - Halka – Su Altyapısı",
+        "kategori": "yaya_yolu",
+        "genislik_m": 3,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -150.522114,
+            -89.537481
+          ],
+          [
+            -150.792491,
+            -89.537063
+          ],
+          [
+            -150.740847,
+            -89.54085
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Y5",
+        "ad": "Y5 - Halka – Batarya / Güç",
+        "kategori": "yaya_yolu",
+        "genislik_m": 3,
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -149.453976,
+            -89.53344
+          ],
+          [
+            -149.016649,
+            -89.532762
+          ],
+          [
+            -148.563065,
+            -89.529231
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "E1",
+        "ad": "E1 - Enerji Kablo Hatları",
+        "kategori": "enerji_hatti",
+        "aciklama": "Güneş sahası ve reaktör → güç aktarım → batarya → çekirdek ve su arıtma.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -137.45633,
+              -89.47482
+            ],
+            [
+              -148.563065,
+              -89.529231
+            ]
+          ],
+          [
+            [
+              -153.212692,
+              -89.500694
+            ],
+            [
+              -148.563065,
+              -89.529231
+            ]
+          ],
+          [
+            [
+              -148.563065,
+              -89.529231
+            ],
+            [
+              -149.016649,
+              -89.532762
+            ]
+          ],
+          [
+            [
+              -149.016649,
+              -89.532762
+            ],
+            [
+              -150.05233,
+              -89.53432
+            ]
+          ],
+          [
+            [
+              -148.563065,
+              -89.529231
+            ],
+            [
+              -152.361242,
+              -89.548149
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B0",
+        "ad": "B0 - Keşif Alanı (2 km yarıçap)",
+        "kategori": "bolge",
+        "alt_kategori": "referans",
+        "yaricap_m": 2000,
+        "aciklama": "Kaynaktaki keşif alanı: en az %25'i ≤5° eğimli, aydınlanma ≥%33, Dünya görüşü ≥%50 olacak şekilde seçilmiş.",
+        "kaynak": "Gracy & Lee, 55. LPSC (2024), abstract 1695 – Connecting Ridge aday iniş noktası (2 km yarıçaplı keşif alanı)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -157.575271,
+              -89.563488
+            ],
+            [
+              -157.066741,
+              -89.571214
+            ],
+            [
+              -156.408102,
+              -89.578323
+            ],
+            [
+              -155.60645,
+              -89.58466
+            ],
+            [
+              -154.67401,
+              -89.590076
+            ],
+            [
+              -153.628359,
+              -89.594442
+            ],
+            [
+              -152.492243,
+              -89.597648
+            ],
+            [
+              -151.292913,
+              -89.59961
+            ],
+            [
+              -150.060965,
+              -89.600276
+            ],
+            [
+              -148.828788,
+              -89.599628
+            ],
+            [
+              -147.628786,
+              -89.597684
+            ],
+            [
+              -146.491592,
+              -89.594495
+            ],
+            [
+              -145.44451,
+              -89.590145
+            ],
+            [
+              -144.510357,
+              -89.584742
+            ],
+            [
+              -143.706784,
+              -89.578417
+            ],
+            [
+              -143.046088,
+              -89.571318
+            ],
+            [
+              -142.535436,
+              -89.5636
+            ],
+            [
+              -142.177381,
+              -89.555423
+            ],
+            [
+              -141.97055,
+              -89.546949
+            ],
+            [
+              -141.910398,
+              -89.538335
+            ],
+            [
+              -141.989935,
+              -89.529732
+            ],
+            [
+              -142.20039,
+              -89.521283
+            ],
+            [
+              -142.531762,
+              -89.513119
+            ],
+            [
+              -142.973272,
+              -89.505365
+            ],
+            [
+              -143.513704,
+              -89.49813
+            ],
+            [
+              -144.141655,
+              -89.491513
+            ],
+            [
+              -144.845712,
+              -89.485602
+            ],
+            [
+              -145.614557,
+              -89.480473
+            ],
+            [
+              -146.437026,
+              -89.476188
+            ],
+            [
+              -147.302135,
+              -89.472801
+            ],
+            [
+              -148.199071,
+              -89.47035
+            ],
+            [
+              -149.117161,
+              -89.468866
+            ],
+            [
+              -150.045838,
+              -89.468364
+            ],
+            [
+              -150.974588,
+              -89.468852
+            ],
+            [
+              -151.892899,
+              -89.470323
+            ],
+            [
+              -152.790202,
+              -89.47276
+            ],
+            [
+              -153.65583,
+              -89.476135
+            ],
+            [
+              -154.478969,
+              -89.480407
+            ],
+            [
+              -155.248638,
+              -89.485525
+            ],
+            [
+              -155.953677,
+              -89.491426
+            ],
+            [
+              -156.582769,
+              -89.498033
+            ],
+            [
+              -157.1245,
+              -89.50526
+            ],
+            [
+              -157.567469,
+              -89.513008
+            ],
+            [
+              -157.900454,
+              -89.521166
+            ],
+            [
+              -158.112667,
+              -89.529613
+            ],
+            [
+              -158.194095,
+              -89.538215
+            ],
+            [
+              -158.135944,
+              -89.54683
+            ],
+            [
+              -157.931198,
+              -89.555307
+            ],
+            [
+              -157.575271,
+              -89.563488
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B1",
+        "ad": "B1 - Yaşam Çekirdeği",
+        "kategori": "bolge",
+        "alt_kategori": "yasam",
+        "yaricap_m": 150,
+        "aciklama": "Basınçlı modüller ve koridorlar.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -150.582488,
+              -89.53677
+            ],
+            [
+              -150.538652,
+              -89.537311
+            ],
+            [
+              -150.486334,
+              -89.537801
+            ],
+            [
+              -150.426423,
+              -89.538232
+            ],
+            [
+              -150.359949,
+              -89.538595
+            ],
+            [
+              -150.288065,
+              -89.538885
+            ],
+            [
+              -150.212028,
+              -89.539095
+            ],
+            [
+              -150.133174,
+              -89.539223
+            ],
+            [
+              -150.052892,
+              -89.539267
+            ],
+            [
+              -149.9726,
+              -89.539225
+            ],
+            [
+              -149.893716,
+              -89.539098
+            ],
+            [
+              -149.81763,
+              -89.538888
+            ],
+            [
+              -149.74568,
+              -89.5386
+            ],
+            [
+              -149.679122,
+              -89.538237
+            ],
+            [
+              -149.619112,
+              -89.537808
+            ],
+            [
+              -149.566682,
+              -89.537318
+            ],
+            [
+              -149.522722,
+              -89.536777
+            ],
+            [
+              -149.487967,
+              -89.536195
+            ],
+            [
+              -149.462983,
+              -89.53558
+            ],
+            [
+              -149.448164,
+              -89.534944
+            ],
+            [
+              -149.443723,
+              -89.534298
+            ],
+            [
+              -149.449693,
+              -89.533653
+            ],
+            [
+              -149.465928,
+              -89.53302
+            ],
+            [
+              -149.492112,
+              -89.532409
+            ],
+            [
+              -149.527765,
+              -89.531831
+            ],
+            [
+              -149.57225,
+              -89.531296
+            ],
+            [
+              -149.624791,
+              -89.530812
+            ],
+            [
+              -149.684485,
+              -89.530389
+            ],
+            [
+              -149.750316,
+              -89.530032
+            ],
+            [
+              -149.821175,
+              -89.529748
+            ],
+            [
+              -149.895875,
+              -89.529541
+            ],
+            [
+              -149.973171,
+              -89.529416
+            ],
+            [
+              -150.05178,
+              -89.529373
+            ],
+            [
+              -150.130398,
+              -89.529415
+            ],
+            [
+              -150.207721,
+              -89.529539
+            ],
+            [
+              -150.282466,
+              -89.529744
+            ],
+            [
+              -150.353387,
+              -89.530027
+            ],
+            [
+              -150.419296,
+              -89.530383
+            ],
+            [
+              -150.479083,
+              -89.530806
+            ],
+            [
+              -150.53173,
+              -89.531289
+            ],
+            [
+              -150.576334,
+              -89.531823
+            ],
+            [
+              -150.612114,
+              -89.5324
+            ],
+            [
+              -150.638434,
+              -89.533011
+            ],
+            [
+              -150.654811,
+              -89.533644
+            ],
+            [
+              -150.660925,
+              -89.534289
+            ],
+            [
+              -150.656629,
+              -89.534935
+            ],
+            [
+              -150.641954,
+              -89.535571
+            ],
+            [
+              -150.61711,
+              -89.536186
+            ],
+            [
+              -150.582488,
+              -89.53677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B2",
+        "ad": "B2 - Su Altyapı Bölgesi",
+        "kategori": "bolge",
+        "alt_kategori": "altyapi",
+        "yaricap_m": 110,
+        "aciklama": "",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -151.161683,
+              -89.540717
+            ],
+            [
+              -151.129773,
+              -89.541117
+            ],
+            [
+              -151.091565,
+              -89.54148
+            ],
+            [
+              -151.047708,
+              -89.541799
+            ],
+            [
+              -150.998955,
+              -89.54207
+            ],
+            [
+              -150.946148,
+              -89.542287
+            ],
+            [
+              -150.890205,
+              -89.542447
+            ],
+            [
+              -150.832103,
+              -89.542546
+            ],
+            [
+              -150.772856,
+              -89.542584
+            ],
+            [
+              -150.713503,
+              -89.542559
+            ],
+            [
+              -150.655082,
+              -89.542472
+            ],
+            [
+              -150.598617,
+              -89.542324
+            ],
+            [
+              -150.545092,
+              -89.542119
+            ],
+            [
+              -150.495439,
+              -89.541859
+            ],
+            [
+              -150.450517,
+              -89.541549
+            ],
+            [
+              -150.411097,
+              -89.541195
+            ],
+            [
+              -150.377852,
+              -89.540802
+            ],
+            [
+              -150.35134,
+              -89.540378
+            ],
+            [
+              -150.332002,
+              -89.539929
+            ],
+            [
+              -150.32015,
+              -89.539464
+            ],
+            [
+              -150.315964,
+              -89.538991
+            ],
+            [
+              -150.319493,
+              -89.538517
+            ],
+            [
+              -150.330653,
+              -89.538051
+            ],
+            [
+              -150.349231,
+              -89.537601
+            ],
+            [
+              -150.37489,
+              -89.537174
+            ],
+            [
+              -150.407177,
+              -89.536778
+            ],
+            [
+              -150.445531,
+              -89.536419
+            ],
+            [
+              -150.489292,
+              -89.536103
+            ],
+            [
+              -150.537714,
+              -89.535836
+            ],
+            [
+              -150.589977,
+              -89.535622
+            ],
+            [
+              -150.6452,
+              -89.535465
+            ],
+            [
+              -150.702457,
+              -89.535367
+            ],
+            [
+              -150.760789,
+              -89.535329
+            ],
+            [
+              -150.819222,
+              -89.535354
+            ],
+            [
+              -150.876777,
+              -89.53544
+            ],
+            [
+              -150.932493,
+              -89.535585
+            ],
+            [
+              -150.985434,
+              -89.535788
+            ],
+            [
+              -151.03471,
+              -89.536044
+            ],
+            [
+              -151.079487,
+              -89.536351
+            ],
+            [
+              -151.119004,
+              -89.536701
+            ],
+            [
+              -151.15258,
+              -89.537091
+            ],
+            [
+              -151.179636,
+              -89.537512
+            ],
+            [
+              -151.199693,
+              -89.537958
+            ],
+            [
+              -151.212391,
+              -89.538421
+            ],
+            [
+              -151.217491,
+              -89.538894
+            ],
+            [
+              -151.214883,
+              -89.539368
+            ],
+            [
+              -151.204588,
+              -89.539835
+            ],
+            [
+              -151.18676,
+              -89.540288
+            ],
+            [
+              -151.161683,
+              -89.540717
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B3",
+        "ad": "B3 - ISRU / Buz Çıkarma Sahası",
+        "kategori": "bolge",
+        "alt_kategori": "altyapi",
+        "yaricap_m": 300,
+        "aciklama": "",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -158.976819,
+              -89.57877
+            ],
+            [
+              -158.902853,
+              -89.579944
+            ],
+            [
+              -158.808161,
+              -89.581037
+            ],
+            [
+              -158.69427,
+              -89.582028
+            ],
+            [
+              -158.563088,
+              -89.582901
+            ],
+            [
+              -158.416878,
+              -89.583638
+            ],
+            [
+              -158.258216,
+              -89.584227
+            ],
+            [
+              -158.089943,
+              -89.584658
+            ],
+            [
+              -157.915109,
+              -89.584921
+            ],
+            [
+              -157.736906,
+              -89.585013
+            ],
+            [
+              -157.558603,
+              -89.584932
+            ],
+            [
+              -157.383468,
+              -89.584679
+            ],
+            [
+              -157.2147,
+              -89.584259
+            ],
+            [
+              -157.05536,
+              -89.583679
+            ],
+            [
+              -156.908303,
+              -89.58295
+            ],
+            [
+              -156.776125,
+              -89.582086
+            ],
+            [
+              -156.661108,
+              -89.581101
+            ],
+            [
+              -156.565184,
+              -89.580014
+            ],
+            [
+              -156.489902,
+              -89.578844
+            ],
+            [
+              -156.436415,
+              -89.577611
+            ],
+            [
+              -156.405463,
+              -89.576338
+            ],
+            [
+              -156.39738,
+              -89.575045
+            ],
+            [
+              -156.412095,
+              -89.573755
+            ],
+            [
+              -156.449155,
+              -89.572491
+            ],
+            [
+              -156.507741,
+              -89.571273
+            ],
+            [
+              -156.586697,
+              -89.570122
+            ],
+            [
+              -156.684556,
+              -89.569057
+            ],
+            [
+              -156.799574,
+              -89.568096
+            ],
+            [
+              -156.929767,
+              -89.567253
+            ],
+            [
+              -157.072937,
+              -89.566544
+            ],
+            [
+              -157.226716,
+              -89.565978
+            ],
+            [
+              -157.388594,
+              -89.565566
+            ],
+            [
+              -157.555958,
+              -89.565315
+            ],
+            [
+              -157.726125,
+              -89.565227
+            ],
+            [
+              -157.896375,
+              -89.565304
+            ],
+            [
+              -158.06399,
+              -89.565546
+            ],
+            [
+              -158.226283,
+              -89.565948
+            ],
+            [
+              -158.380636,
+              -89.566504
+            ],
+            [
+              -158.524531,
+              -89.567205
+            ],
+            [
+              -158.65559,
+              -89.56804
+            ],
+            [
+              -158.771605,
+              -89.568995
+            ],
+            [
+              -158.870576,
+              -89.570054
+            ],
+            [
+              -158.950743,
+              -89.5712
+            ],
+            [
+              -159.010623,
+              -89.572414
+            ],
+            [
+              -159.049039,
+              -89.573676
+            ],
+            [
+              -159.06515,
+              -89.574965
+            ],
+            [
+              -159.058479,
+              -89.576258
+            ],
+            [
+              -159.028933,
+              -89.577534
+            ],
+            [
+              -158.976819,
+              -89.57877
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B4",
+        "ad": "B4 - Enerji Depolama Bölgesi",
+        "kategori": "bolge",
+        "alt_kategori": "enerji",
+        "yaricap_m": 120,
+        "aciklama": "",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -149.204292,
+              -89.533039
+            ],
+            [
+              -149.168242,
+              -89.533465
+            ],
+            [
+              -149.125601,
+              -89.533849
+            ],
+            [
+              -149.077096,
+              -89.534184
+            ],
+            [
+              -149.02356,
+              -89.534465
+            ],
+            [
+              -148.965922,
+              -89.534685
+            ],
+            [
+              -148.905184,
+              -89.534843
+            ],
+            [
+              -148.84241,
+              -89.534934
+            ],
+            [
+              -148.778699,
+              -89.534957
+            ],
+            [
+              -148.715168,
+              -89.534912
+            ],
+            [
+              -148.652933,
+              -89.534799
+            ],
+            [
+              -148.593082,
+              -89.534621
+            ],
+            [
+              -148.536663,
+              -89.53438
+            ],
+            [
+              -148.484654,
+              -89.534082
+            ],
+            [
+              -148.437956,
+              -89.53373
+            ],
+            [
+              -148.39737,
+              -89.533332
+            ],
+            [
+              -148.363584,
+              -89.532893
+            ],
+            [
+              -148.337166,
+              -89.532423
+            ],
+            [
+              -148.318548,
+              -89.531928
+            ],
+            [
+              -148.308026,
+              -89.531417
+            ],
+            [
+              -148.305756,
+              -89.5309
+            ],
+            [
+              -148.311748,
+              -89.530385
+            ],
+            [
+              -148.325873,
+              -89.52988
+            ],
+            [
+              -148.347866,
+              -89.529395
+            ],
+            [
+              -148.37733,
+              -89.528937
+            ],
+            [
+              -148.413745,
+              -89.528515
+            ],
+            [
+              -148.456481,
+              -89.528136
+            ],
+            [
+              -148.504803,
+              -89.527805
+            ],
+            [
+              -148.557889,
+              -89.527528
+            ],
+            [
+              -148.614844,
+              -89.527311
+            ],
+            [
+              -148.67471,
+              -89.527156
+            ],
+            [
+              -148.736484,
+              -89.527067
+            ],
+            [
+              -148.799135,
+              -89.527044
+            ],
+            [
+              -148.861616,
+              -89.527088
+            ],
+            [
+              -148.922886,
+              -89.527199
+            ],
+            [
+              -148.98192,
+              -89.527374
+            ],
+            [
+              -149.037727,
+              -89.527611
+            ],
+            [
+              -149.08937,
+              -89.527906
+            ],
+            [
+              -149.135974,
+              -89.528253
+            ],
+            [
+              -149.176744,
+              -89.528647
+            ],
+            [
+              -149.210978,
+              -89.529082
+            ],
+            [
+              -149.23808,
+              -89.529549
+            ],
+            [
+              -149.25757,
+              -89.530041
+            ],
+            [
+              -149.269091,
+              -89.53055
+            ],
+            [
+              -149.272423,
+              -89.531067
+            ],
+            [
+              -149.267479,
+              -89.531583
+            ],
+            [
+              -149.25432,
+              -89.53209
+            ],
+            [
+              -149.233143,
+              -89.532578
+            ],
+            [
+              -149.204292,
+              -89.533039
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B5",
+        "ad": "B5 - Güneş Enerjisi Sahası",
+        "kategori": "bolge",
+        "alt_kategori": "enerji",
+        "yaricap_m": 400,
+        "aciklama": "",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -138.534811,
+              -89.483648
+            ],
+            [
+              -138.398597,
+              -89.484862
+            ],
+            [
+              -138.245317,
+              -89.485902
+            ],
+            [
+              -138.07766,
+              -89.486749
+            ],
+            [
+              -137.898625,
+              -89.487388
+            ],
+            [
+              -137.71146,
+              -89.487807
+            ],
+            [
+              -137.519595,
+              -89.487999
+            ],
+            [
+              -137.326563,
+              -89.487959
+            ],
+            [
+              -137.135924,
+              -89.487688
+            ],
+            [
+              -136.951184,
+              -89.487192
+            ],
+            [
+              -136.775719,
+              -89.48648
+            ],
+            [
+              -136.612697,
+              -89.485564
+            ],
+            [
+              -136.465018,
+              -89.484462
+            ],
+            [
+              -136.335252,
+              -89.483192
+            ],
+            [
+              -136.225596,
+              -89.48178
+            ],
+            [
+              -136.137838,
+              -89.480248
+            ],
+            [
+              -136.073333,
+              -89.478625
+            ],
+            [
+              -136.032993,
+              -89.476939
+            ],
+            [
+              -136.017285,
+              -89.47522
+            ],
+            [
+              -136.026237,
+              -89.473496
+            ],
+            [
+              -136.059458,
+              -89.471798
+            ],
+            [
+              -136.116158,
+              -89.470154
+            ],
+            [
+              -136.195175,
+              -89.468591
+            ],
+            [
+              -136.295011,
+              -89.467136
+            ],
+            [
+              -136.413862,
+              -89.465812
+            ],
+            [
+              -136.549655,
+              -89.464642
+            ],
+            [
+              -136.700089,
+              -89.463643
+            ],
+            [
+              -136.862666,
+              -89.462832
+            ],
+            [
+              -137.034734,
+              -89.462222
+            ],
+            [
+              -137.213518,
+              -89.461823
+            ],
+            [
+              -137.396162,
+              -89.461641
+            ],
+            [
+              -137.579762,
+              -89.461679
+            ],
+            [
+              -137.761401,
+              -89.461936
+            ],
+            [
+              -137.938187,
+              -89.462409
+            ],
+            [
+              -138.107289,
+              -89.463089
+            ],
+            [
+              -138.26597,
+              -89.463967
+            ],
+            [
+              -138.411626,
+              -89.465027
+            ],
+            [
+              -138.541824,
+              -89.466253
+            ],
+            [
+              -138.654336,
+              -89.467625
+            ],
+            [
+              -138.747179,
+              -89.46912
+            ],
+            [
+              -138.81865,
+              -89.470713
+            ],
+            [
+              -138.867363,
+              -89.472379
+            ],
+            [
+              -138.892282,
+              -89.474089
+            ],
+            [
+              -138.89275,
+              -89.475815
+            ],
+            [
+              -138.868519,
+              -89.477526
+            ],
+            [
+              -138.819768,
+              -89.479194
+            ],
+            [
+              -138.747115,
+              -89.480788
+            ],
+            [
+              -138.651627,
+              -89.482282
+            ],
+            [
+              -138.534811,
+              -89.483648
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B6",
+        "ad": "B6 - Reaktör Kısıtlı Bölgesi",
+        "kategori": "bolge",
+        "alt_kategori": "tehlike",
+        "yaricap_m": 400,
+        "aciklama": "Radyasyon nedeniyle insan girişi yok; yalnızca uzaktan veya rover ile bakım.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -154.734197,
+              -89.510424
+            ],
+            [
+              -154.635945,
+              -89.511932
+            ],
+            [
+              -154.51479,
+              -89.513316
+            ],
+            [
+              -154.37272,
+              -89.514551
+            ],
+            [
+              -154.212157,
+              -89.515614
+            ],
+            [
+              -154.035912,
+              -89.516487
+            ],
+            [
+              -153.847141,
+              -89.517152
+            ],
+            [
+              -153.649274,
+              -89.517599
+            ],
+            [
+              -153.445949,
+              -89.517818
+            ],
+            [
+              -153.240924,
+              -89.517806
+            ],
+            [
+              -153.037998,
+              -89.517563
+            ],
+            [
+              -152.840923,
+              -89.517092
+            ],
+            [
+              -152.653316,
+              -89.516404
+            ],
+            [
+              -152.478583,
+              -89.515511
+            ],
+            [
+              -152.319844,
+              -89.514428
+            ],
+            [
+              -152.179875,
+              -89.513177
+            ],
+            [
+              -152.061051,
+              -89.511779
+            ],
+            [
+              -151.965314,
+              -89.510259
+            ],
+            [
+              -151.894143,
+              -89.508644
+            ],
+            [
+              -151.848544,
+              -89.506964
+            ],
+            [
+              -151.82905,
+              -89.505247
+            ],
+            [
+              -151.835725,
+              -89.503522
+            ],
+            [
+              -151.868186,
+              -89.50182
+            ],
+            [
+              -151.925624,
+              -89.500169
+            ],
+            [
+              -152.00684,
+              -89.498596
+            ],
+            [
+              -152.110272,
+              -89.497128
+            ],
+            [
+              -152.234037,
+              -89.495788
+            ],
+            [
+              -152.375967,
+              -89.494599
+            ],
+            [
+              -152.533651,
+              -89.49358
+            ],
+            [
+              -152.704469,
+              -89.492747
+            ],
+            [
+              -152.885637,
+              -89.492113
+            ],
+            [
+              -153.074241,
+              -89.491689
+            ],
+            [
+              -153.267278,
+              -89.491481
+            ],
+            [
+              -153.46169,
+              -89.491493
+            ],
+            [
+              -153.654402,
+              -89.491724
+            ],
+            [
+              -153.842362,
+              -89.49217
+            ],
+            [
+              -154.022574,
+              -89.492826
+            ],
+            [
+              -154.192134,
+              -89.493679
+            ],
+            [
+              -154.348276,
+              -89.494717
+            ],
+            [
+              -154.488399,
+              -89.495923
+            ],
+            [
+              -154.610116,
+              -89.497277
+            ],
+            [
+              -154.711287,
+              -89.498757
+            ],
+            [
+              -154.790061,
+              -89.50034
+            ],
+            [
+              -154.844913,
+              -89.501998
+            ],
+            [
+              -154.874684,
+              -89.503704
+            ],
+            [
+              -154.878607,
+              -89.505429
+            ],
+            [
+              -154.856347,
+              -89.507144
+            ],
+            [
+              -154.808016,
+              -89.508818
+            ],
+            [
+              -154.734197,
+              -89.510424
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B7",
+        "ad": "B7 - Lojistik Bölgesi",
+        "kategori": "bolge",
+        "alt_kategori": "lojistik",
+        "yaricap_m": 180,
+        "aciklama": "",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -149.085781,
+              -89.547022
+            ],
+            [
+              -149.029842,
+              -89.547661
+            ],
+            [
+              -148.963667,
+              -89.548235
+            ],
+            [
+              -148.888383,
+              -89.548736
+            ],
+            [
+              -148.805287,
+              -89.549155
+            ],
+            [
+              -148.71583,
+              -89.549483
+            ],
+            [
+              -148.621585,
+              -89.549715
+            ],
+            [
+              -148.524218,
+              -89.549848
+            ],
+            [
+              -148.42546,
+              -89.549878
+            ],
+            [
+              -148.327066,
+              -89.549805
+            ],
+            [
+              -148.230786,
+              -89.549631
+            ],
+            [
+              -148.138327,
+              -89.549358
+            ],
+            [
+              -148.051322,
+              -89.548992
+            ],
+            [
+              -147.971295,
+              -89.548538
+            ],
+            [
+              -147.899638,
+              -89.548006
+            ],
+            [
+              -147.837579,
+              -89.547403
+            ],
+            [
+              -147.786167,
+              -89.546741
+            ],
+            [
+              -147.74625,
+              -89.546032
+            ],
+            [
+              -147.718469,
+              -89.545288
+            ],
+            [
+              -147.703242,
+              -89.544521
+            ],
+            [
+              -147.70077,
+              -89.543744
+            ],
+            [
+              -147.711028,
+              -89.542972
+            ],
+            [
+              -147.733779,
+              -89.542217
+            ],
+            [
+              -147.768576,
+              -89.541492
+            ],
+            [
+              -147.814778,
+              -89.54081
+            ],
+            [
+              -147.871559,
+              -89.540181
+            ],
+            [
+              -147.937928,
+              -89.539616
+            ],
+            [
+              -148.012746,
+              -89.539125
+            ],
+            [
+              -148.094747,
+              -89.538716
+            ],
+            [
+              -148.182555,
+              -89.538395
+            ],
+            [
+              -148.274709,
+              -89.538169
+            ],
+            [
+              -148.369685,
+              -89.53804
+            ],
+            [
+              -148.465917,
+              -89.53801
+            ],
+            [
+              -148.561819,
+              -89.538081
+            ],
+            [
+              -148.655814,
+              -89.538251
+            ],
+            [
+              -148.746349,
+              -89.538517
+            ],
+            [
+              -148.831923,
+              -89.538875
+            ],
+            [
+              -148.911109,
+              -89.539319
+            ],
+            [
+              -148.982573,
+              -89.539842
+            ],
+            [
+              -149.045098,
+              -89.540434
+            ],
+            [
+              -149.097606,
+              -89.541087
+            ],
+            [
+              -149.139172,
+              -89.541788
+            ],
+            [
+              -149.169044,
+              -89.542527
+            ],
+            [
+              -149.18666,
+              -89.543291
+            ],
+            [
+              -149.191659,
+              -89.544066
+            ],
+            [
+              -149.183891,
+              -89.54484
+            ],
+            [
+              -149.163425,
+              -89.5456
+            ],
+            [
+              -149.130551,
+              -89.546331
+            ],
+            [
+              -149.085781,
+              -89.547022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B8",
+        "ad": "B8 - İniş Pedi",
+        "kategori": "bolge",
+        "alt_kategori": "lojistik",
+        "yaricap_m": 50,
+        "aciklama": "",
+        "kaynak": "53. ICES (2024), Connecting Ridge B yerleşim çalışması – ISRU / güç / iniş koordinatları"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -145.473998,
+              -89.563337
+            ],
+            [
+              -145.45646,
+              -89.563506
+            ],
+            [
+              -145.436158,
+              -89.563656
+            ],
+            [
+              -145.41344,
+              -89.563785
+            ],
+            [
+              -145.388696,
+              -89.56389
+            ],
+            [
+              -145.362351,
+              -89.56397
+            ],
+            [
+              -145.334861,
+              -89.564022
+            ],
+            [
+              -145.306702,
+              -89.564047
+            ],
+            [
+              -145.278359,
+              -89.564043
+            ],
+            [
+              -145.250324,
+              -89.564011
+            ],
+            [
+              -145.223081,
+              -89.563952
+            ],
+            [
+              -145.197101,
+              -89.563866
+            ],
+            [
+              -145.172833,
+              -89.563755
+            ],
+            [
+              -145.150694,
+              -89.56362
+            ],
+            [
+              -145.131064,
+              -89.563465
+            ],
+            [
+              -145.114279,
+              -89.563291
+            ],
+            [
+              -145.100625,
+              -89.563102
+            ],
+            [
+              -145.090332,
+              -89.562901
+            ],
+            [
+              -145.083572,
+              -89.562692
+            ],
+            [
+              -145.080456,
+              -89.562477
+            ],
+            [
+              -145.081032,
+              -89.562262
+            ],
+            [
+              -145.085285,
+              -89.562048
+            ],
+            [
+              -145.093137,
+              -89.561841
+            ],
+            [
+              -145.104449,
+              -89.561644
+            ],
+            [
+              -145.119024,
+              -89.561459
+            ],
+            [
+              -145.13661,
+              -89.561291
+            ],
+            [
+              -145.156904,
+              -89.561141
+            ],
+            [
+              -145.179561,
+              -89.561013
+            ],
+            [
+              -145.204193,
+              -89.560909
+            ],
+            [
+              -145.230382,
+              -89.56083
+            ],
+            [
+              -145.257685,
+              -89.560778
+            ],
+            [
+              -145.285638,
+              -89.560753
+            ],
+            [
+              -145.313768,
+              -89.560757
+            ],
+            [
+              -145.3416,
+              -89.560788
+            ],
+            [
+              -145.368663,
+              -89.560847
+            ],
+            [
+              -145.394497,
+              -89.560933
+            ],
+            [
+              -145.418666,
+              -89.561043
+            ],
+            [
+              -145.440756,
+              -89.561177
+            ],
+            [
+              -145.460393,
+              -89.561332
+            ],
+            [
+              -145.47724,
+              -89.561505
+            ],
+            [
+              -145.491007,
+              -89.561693
+            ],
+            [
+              -145.501455,
+              -89.561893
+            ],
+            [
+              -145.508402,
+              -89.562102
+            ],
+            [
+              -145.511725,
+              -89.562316
+            ],
+            [
+              -145.511361,
+              -89.562532
+            ],
+            [
+              -145.507311,
+              -89.562746
+            ],
+            [
+              -145.499639,
+              -89.562953
+            ],
+            [
+              -145.488473,
+              -89.563151
+            ],
+            [
+              -145.473998,
+              -89.563337
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B9",
+        "ad": "B9 - İniş Egzoz Tampon Bölgesi",
+        "kategori": "bolge",
+        "alt_kategori": "tehlike",
+        "yaricap_m": 700,
+        "aciklama": "Roket egzozunun savurduğu regolit nedeniyle bu alana yapı konmaz.",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -147.856178,
+              -89.575119
+            ],
+            [
+              -147.616063,
+              -89.577561
+            ],
+            [
+              -147.331986,
+              -89.579742
+            ],
+            [
+              -147.008727,
+              -89.581618
+            ],
+            [
+              -146.652063,
+              -89.583154
+            ],
+            [
+              -146.268659,
+              -89.58432
+            ],
+            [
+              -145.865914,
+              -89.585092
+            ],
+            [
+              -145.451775,
+              -89.585456
+            ],
+            [
+              -145.034515,
+              -89.585402
+            ],
+            [
+              -144.622498,
+              -89.584934
+            ],
+            [
+              -144.223938,
+              -89.58406
+            ],
+            [
+              -143.84666,
+              -89.582798
+            ],
+            [
+              -143.497894,
+              -89.581172
+            ],
+            [
+              -143.184092,
+              -89.579214
+            ],
+            [
+              -142.910785,
+              -89.576963
+            ],
+            [
+              -142.682489,
+              -89.574461
+            ],
+            [
+              -142.502652,
+              -89.571755
+            ],
+            [
+              -142.373635,
+              -89.568895
+            ],
+            [
+              -142.296738,
+              -89.565931
+            ],
+            [
+              -142.272251,
+              -89.562918
+            ],
+            [
+              -142.299522,
+              -89.559905
+            ],
+            [
+              -142.377043,
+              -89.556945
+            ],
+            [
+              -142.502547,
+              -89.554087
+            ],
+            [
+              -142.673099,
+              -89.551377
+            ],
+            [
+              -142.885193,
+              -89.548858
+            ],
+            [
+              -143.134839,
+              -89.54657
+            ],
+            [
+              -143.417645,
+              -89.544548
+            ],
+            [
+              -143.728895,
+              -89.542824
+            ],
+            [
+              -144.063609,
+              -89.541423
+            ],
+            [
+              -144.41661,
+              -89.540366
+            ],
+            [
+              -144.782571,
+              -89.539669
+            ],
+            [
+              -145.156066,
+              -89.539342
+            ],
+            [
+              -145.531611,
+              -89.539389
+            ],
+            [
+              -145.903708,
+              -89.539811
+            ],
+            [
+              -146.266884,
+              -89.540601
+            ],
+            [
+              -146.615733,
+              -89.541747
+            ],
+            [
+              -146.944963,
+              -89.543233
+            ],
+            [
+              -147.24944,
+              -89.545036
+            ],
+            [
+              -147.524247,
+              -89.547128
+            ],
+            [
+              -147.764743,
+              -89.549478
+            ],
+            [
+              -147.966631,
+              -89.55205
+            ],
+            [
+              -148.126036,
+              -89.554802
+            ],
+            [
+              -148.239588,
+              -89.55769
+            ],
+            [
+              -148.304514,
+              -89.560668
+            ],
+            [
+              -148.31873,
+              -89.563686
+            ],
+            [
+              -148.280937,
+              -89.566692
+            ],
+            [
+              -148.190717,
+              -89.569634
+            ],
+            [
+              -148.048608,
+              -89.57246
+            ],
+            [
+              -147.856178,
+              -89.575119
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B10",
+        "ad": "B10 - Bilim Sahası",
+        "kategori": "bolge",
+        "alt_kategori": "bilim",
+        "yaricap_m": 120,
+        "aciklama": "",
+        "kaynak": "Tasarım varsayımı – eğim LOLA verisiyle doğrulanmalı"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -152.918379,
+              -89.535697
+            ],
+            [
+              -152.885609,
+              -89.536141
+            ],
+            [
+              -152.84589,
+              -89.536547
+            ],
+            [
+              -152.799894,
+              -89.536907
+            ],
+            [
+              -152.748409,
+              -89.537215
+            ],
+            [
+              -152.692326,
+              -89.537466
+            ],
+            [
+              -152.632617,
+              -89.537655
+            ],
+            [
+              -152.570325,
+              -89.537779
+            ],
+            [
+              -152.506541,
+              -89.537835
+            ],
+            [
+              -152.442384,
+              -89.537824
+            ],
+            [
+              -152.378979,
+              -89.537744
+            ],
+            [
+              -152.317439,
+              -89.537598
+            ],
+            [
+              -152.258839,
+              -89.537388
+            ],
+            [
+              -152.204202,
+              -89.537117
+            ],
+            [
+              -152.154474,
+              -89.536791
+            ],
+            [
+              -152.110512,
+              -89.536415
+            ],
+            [
+              -152.073067,
+              -89.535995
+            ],
+            [
+              -152.042771,
+              -89.535539
+            ],
+            [
+              -152.020126,
+              -89.535055
+            ],
+            [
+              -152.005499,
+              -89.534552
+            ],
+            [
+              -151.999116,
+              -89.534037
+            ],
+            [
+              -152.001059,
+              -89.533519
+            ],
+            [
+              -152.011267,
+              -89.533008
+            ],
+            [
+              -152.029539,
+              -89.532513
+            ],
+            [
+              -152.05554,
+              -89.53204
+            ],
+            [
+              -152.088807,
+              -89.5316
+            ],
+            [
+              -152.12876,
+              -89.531198
+            ],
+            [
+              -152.174708,
+              -89.530843
+            ],
+            [
+              -152.225868,
+              -89.530539
+            ],
+            [
+              -152.281372,
+              -89.530292
+            ],
+            [
+              -152.340285,
+              -89.530106
+            ],
+            [
+              -152.40162,
+              -89.529984
+            ],
+            [
+              -152.464352,
+              -89.529928
+            ],
+            [
+              -152.527432,
+              -89.529939
+            ],
+            [
+              -152.589808,
+              -89.530018
+            ],
+            [
+              -152.65044,
+              -89.530161
+            ],
+            [
+              -152.708311,
+              -89.530368
+            ],
+            [
+              -152.762452,
+              -89.530635
+            ],
+            [
+              -152.811947,
+              -89.530957
+            ],
+            [
+              -152.855956,
+              -89.531329
+            ],
+            [
+              -152.893726,
+              -89.531744
+            ],
+            [
+              -152.924602,
+              -89.532196
+            ],
+            [
+              -152.948042,
+              -89.532677
+            ],
+            [
+              -152.963625,
+              -89.533179
+            ],
+            [
+              -152.971061,
+              -89.533693
+            ],
+            [
+              -152.970195,
+              -89.534211
+            ],
+            [
+              -152.961016,
+              -89.534723
+            ],
+            [
+              -152.943652,
+              -89.535221
+            ],
+            [
+              -152.918379,
+              -89.535697
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
