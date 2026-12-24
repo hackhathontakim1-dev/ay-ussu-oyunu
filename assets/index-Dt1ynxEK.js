@@ -4345,7 +4345,7 @@ void main() {
       <button data-act="menu-ekran" data-e="ayar">Ayarlar</button>
       <button data-act="acilis">Açılışı izle</button>
     </div>`}function jv({ilk:e}){let t=(e,t,n,r)=>`<button class="${r?`main`:``}" data-act="zorluk-sec" data-z="${e}">${t}${r?` (önerilen)`:``}<span class="sub">${n}</span></button>`,n=e=>Z.ZORLUK[e].STOK_GUN,r=e?`kolay`:Z.ZORLUK_VARSAYILAN;return`<h2>Zorluk seç</h2><div class="sub">${e?`İlk kez oynuyorsan Kolay'ı öneririz. `:``}Olay: gün başında çıkan karar kartı (tozlu paneller, su hattı...).</div>
-    <div class="menu-list">${t(`kolay`,`Kolay`,`olay yok · ${n(`kolay`)} günlük stok`,r===`kolay`)}${t(`normal`,`Normal`,`olaylar · ${n(`normal`)} günlük stok`,r===`normal`)}${t(`zor`,`Zor`,`olaylar · ${n(`zor`)} günlük stok`,r===`zor`)}</div>
+    <div class="menu-list">${t(`kolay`,`Kolay`,`2 olay · ${n(`kolay`)} günlük stok`,r===`kolay`)}${t(`normal`,`Normal`,`olaylar · ${n(`normal`)} günlük stok`,r===`normal`)}${t(`zor`,`Zor`,`olaylar · ${n(`zor`)} günlük stok`,r===`zor`)}</div>
     <div class="btns"><button data-act="menu-ekran" data-e="ana">← Menü</button></div>`}function Mv(e){return`<h2>Kayıtlı oyun silinecek</h2>
     <div>Gün ${Ph(e)}/14 kaydı silinir ve yeni oyun başlar. Bu geri alınamaz.</div>
     <div class="btns"><button class="main" data-act="yeni-onay">Sil ve başla</button><button data-act="menu-ekran" data-e="ana">Vazgeç</button></div>`}function Nv(e){let t=(t,n,r)=>`<label class="chk"><input type="checkbox" data-act="ayar" data-k="${t}" ${e[t]?`checked`:``}> <span>${n}<span class="sub"> ${r}</span></span></label>`;return`<h2>Ayarlar</h2>
